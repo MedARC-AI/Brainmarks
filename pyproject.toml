@@ -28,7 +28,6 @@ dependencies = [
     "s3fs",
     "scikit-learn",
     "scipy",
-    "setuptools<67",
     "tabulate",
     "templateflow",
     "torch",
